@@ -12,16 +12,10 @@
 	<string>1.0</string>
 	<key>CFBundleName</key>
 	<string>AnchorArranger</string>
-	<key>CFBundleVersion</key>
-	<string>6</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0</string>
-	<key>UpdateFeedURL</key>
-	<string>https://raw.githubusercontent.com/wsimm/AchorArranger/main/AnchorArranger.glyphsPalette/Contents/Info.plist</string>
-	<key>productPageURL</key>
-	<string>https://github.com/wsimm/AchorArranger</string>
-	<key>productReleaseNotes</key>
-	<string>First Release, Anchor Arranger Takes care of calculating the distance between the anchors and upper or the bottom node of the  glyphs  to guarantee the consistency of your font.</string>
+	<string>1.2</string>
+	<key>CFBundleVersion</key>
+	<string>8</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>Copyright, Wasim Alhajebi, 2022</string>
 	<key>NSPrincipalClass</key>
@@ -30,5 +24,11 @@
 	<array>
 		<string>plugin.py</string>
 	</array>
+	<key>UpdateFeedURL</key>
+	<string>https://raw.githubusercontent.com/wsimm/AchorArranger/master/AnchorArranger.glyphsPalette/Contents/Info.plist</string>
+	<key>productPageURL</key>
+	<string>https://github.com/wsimm/AchorArranger</string>
+	<key>productReleaseNotes</key>
+	<string>1.2: Glyphs 3 and Glyphs 4 from the same code. The panel is raw AppKit now (no vanilla). Edge, Nudge and Point: measure from the glyph's edge, from where the anchor is, or from a point you select. One pad cut in four: click a side to place the anchors there, each side with its own distance; click a number to type it. A ? button shows how each mode works. 1.1: Glyphs 4 support. First Release: Anchor Arranger calculates the distance between the anchors and the top or bottom of the glyphs to keep your font consistent.</string>
 </dict>
 </plist>
