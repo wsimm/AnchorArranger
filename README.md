@@ -1,4 +1,4 @@
-# AchorArranger
+# Anchor Arranger
 Anchor Arranger is a <a href="http://glyphsapp.com/">Glyphs</a> palette plugin. It places the selected anchors a set distance from the glyph, so every glyph in your font keeps the same spacing. It runs in Glyphs 3 and Glyphs 4.
 
 ### How it works
