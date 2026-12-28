@@ -14,7 +14,7 @@ Anchor Arranger is a <a href="http://glyphsapp.com/">Glyphs</a> palette plugin. 
 
 ### Screenshot
 
-<img src="https://github.com/wsimm/AchorArranger/raw/master/AnchorArrangerScreenshot.png" width="482">
+<img src="https://github.com/wsimm/AchorArranger/raw/master/AnchorArrangerScreenshot.png" width="614">
 
 ### Install
 
