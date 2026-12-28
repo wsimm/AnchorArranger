@@ -285,6 +285,34 @@ class Quad(View):
         self._nsView = v
 
 
+def _link():
+    class AARawLink(AppKit.NSButton):
+        # a borderless button that shows the pointing hand, for a link
+        def resetCursorRects(self):
+            self.addCursorRect_cursor_(self.bounds(), AppKit.NSCursor.pointingHandCursor())
+    return AARawLink
+
+
+LinkClass = _cls("AARawLink", _link)
+
+
+class LinkButton(View):
+    """An invisible button over something (the logo) that opens a web address."""
+
+    def __init__(self, posSize, url):
+        View.__init__(self, posSize)
+        b = LinkClass.alloc().initWithFrame_(((0, 0), (10, 10)))
+        b.setTitle_(""); b.setBordered_(False); b.setTransparent_(True)
+        self._url = url
+        self._target = _target_for(self, lambda sender: AppKit.NSWorkspace.sharedWorkspace().openURL_(
+            AppKit.NSURL.URLWithString_(self._url)))
+        b.setTarget_(self._target); b.setAction_("fire:")
+        self._nsView = b
+
+    def getNSButton(self):
+        return self._nsView
+
+
 class HelpButton(View):
     """The system round "?" button."""
 

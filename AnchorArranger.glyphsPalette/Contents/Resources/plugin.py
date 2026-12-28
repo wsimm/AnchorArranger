@@ -128,7 +128,8 @@ class AnchorArranger(PalettePlugin):
         g.logo = ImageView((m - 1, y1, 12, H))
         g.logo.setImage(imageObject=logoIcon(17))
         rawui.tint(g.logo.getNSImageView(), ink)
-        g.logo.getNSImageView().setToolTip_("Anchor Arranger")
+        g.logoLink = rawui.LinkButton((m - 1, y1, 12, H), "https://www.instagram.com/wsim/")   # his Instagram
+        g.logoLink.getNSButton().setToolTip_("@wsim on Instagram")
         HB = 21                                 # the system help button's own size
         sx = m + 12 + sib
         self.modeNames = ("Edge", "Nudge", "Point")
